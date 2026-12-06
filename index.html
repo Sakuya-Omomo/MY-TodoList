@@ -3,56 +3,105 @@
     <meta charset="UTF-8" />
     <title>JS + CSS Clock</title>
     <link rel="icon" href="https://fav.farm/⌚" />
+	<link href="https://fonts.googleapis.com/css?family=M+PLUS+Rounded+1c" rel="stylesheet">
     <link rel="stylesheet" href="style.css" />
   </head>
   <header></header>
   <body>
     <div class="calenderbody"></div>
     <div class="clock">
-      <div class="circular-text-container">
-<span class="char" style="--angle: 35.0deg;">1</span>
-	<span class="char" style="--angle: 44.7deg;">&nbsp;</span>
-	<span class="char" style="--angle: 54.5deg;">&nbsp;</span>
-	<span class="char" style="--angle: 64.2deg;">2</span>
-	<span class="char" style="--angle: 73.9deg;">&nbsp;</span>
-	<span class="char" style="--angle: 83.6deg;">&nbsp;</span>
-	<span class="char" style="--angle: 93.4deg;">3</span>
-	<span class="char" style="--angle: 103.1deg;">&nbsp;</span>
-	<span class="char" style="--angle: 112.8deg;">&nbsp;</span>
-	<span class="char" style="--angle: 122.6deg;">4</span>
-	<span class="char" style="--angle: 132.3deg;">&nbsp;</span>
-	<span class="char" style="--angle: 142.0deg;">&nbsp;</span>
-	<span class="char" style="--angle: 151.8deg;">5</span>
-	<span class="char" style="--angle: 161.5deg;">&nbsp;</span>
-	<span class="char" style="--angle: 171.2deg;">&nbsp;</span>
-	<span class="char" style="--angle: 180.9deg;">6</span>
-	<span class="char" style="--angle: 190.7deg;">&nbsp;</span>
-	<span class="char" style="--angle: 200.4deg;">&nbsp;</span>
-	<span class="char" style="--angle: 210.1deg;">7</span>
-	<span class="char" style="--angle: 219.9deg;">&nbsp;</span>
-	<span class="char" style="--angle: 229.6deg;">&nbsp;</span>
-	<span class="char" style="--angle: 239.3deg;">8</span>
-	<span class="char" style="--angle: 249.1deg;">&nbsp;</span>
-	<span class="char" style="--angle: 258.8deg;">&nbsp;</span>
-	<span class="char" style="--angle: 268.5deg;">9</span>
-	<span class="char" style="--angle: 278.2deg;">&nbsp;</span>
-	<span class="char" style="--angle: 288.0deg;">&nbsp;</span>
-	<span class="char" style="--angle: 297.7deg;">1</span>
-	<span class="char" style="--angle: 307.4deg;">0</span>
-	<span class="char" style="--angle: 317.2deg;">&nbsp;</span>
-	<span class="char" style="--angle: 326.9deg;">1</span>
-	<span class="char" style="--angle: 336.6deg;">1</span>
-	<span class="char" style="--angle: 346.4deg;">&nbsp;</span>
-	<span class="char" style="--angle: 356.1deg;">1</span>
-	<span class="char" style="--angle: 365.8deg;">2</span>
-	<span class="char" style="--angle: 375.5deg;">&nbsp;</span>
-</div>
-      <div class="clock-face">
-        <div class="hand hour-hand "></div>
-        <div class="hand min-hand"></div>
-        <div class="hand second-hand"></div>
-      </div>
-    </div>
-    <script src="index.js"></script>
+		<div class="circular-text-container">
+			<span class="char" style="--angle: 35.0deg;">1</span>
+			<span class="char" style="--angle: 44.7deg;">&nbsp;</span>
+			<span class="char" style="--angle: 54.5deg;">&nbsp;</span>
+			<span class="char" style="--angle: 64.2deg;">2</span>
+			<span class="char" style="--angle: 73.9deg;">&nbsp;</span>
+			<span class="char" style="--angle: 83.6deg;">&nbsp;</span>
+			<span class="char" style="--angle: 93.4deg;">3</span>
+			<span class="char" style="--angle: 103.1deg;">&nbsp;</span>
+			<span class="char" style="--angle: 112.8deg;">&nbsp;</span>
+			<span class="char" style="--angle: 122.6deg;">4</span>
+			<span class="char" style="--angle: 132.3deg;">&nbsp;</span>
+			<span class="char" style="--angle: 142.0deg;">&nbsp;</span>
+			<span class="char" style="--angle: 151.8deg;">5</span>
+			<span class="char" style="--angle: 161.5deg;">&nbsp;</span>
+			<span class="char" style="--angle: 171.2deg;">&nbsp;</span>
+			<span class="char" style="--angle: 180.9deg;">6</span>
+			<span class="char" style="--angle: 190.7deg;">&nbsp;</span>
+			<span class="char" style="--angle: 200.4deg;">&nbsp;</span>
+			<span class="char" style="--angle: 210.1deg;">7</span>
+			<span class="char" style="--angle: 219.9deg;">&nbsp;</span>
+			<span class="char" style="--angle: 229.6deg;">&nbsp;</span>
+			<span class="char" style="--angle: 239.3deg;">8</span>
+			<span class="char" style="--angle: 249.1deg;">&nbsp;</span>
+			<span class="char" style="--angle: 258.8deg;">&nbsp;</span>
+			<span class="char" style="--angle: 268.5deg;">9</span>
+			<span class="char" style="--angle: 278.2deg;">&nbsp;</span>
+			<span class="char" style="--angle: 288.0deg;">&nbsp;</span>
+			<span class="char" style="--angle: 297.7deg;">1</span>
+			<span class="char" style="--angle: 307.4deg;">0</span>
+			<span class="char" style="--angle: 317.2deg;">&nbsp;</span>
+			<span class="char" style="--angle: 326.9deg;">1</span>
+			<span class="char" style="--angle: 336.6deg;">1</span>
+			<span class="char" style="--angle: 346.4deg;">&nbsp;</span>
+			<span class="char" style="--angle: 356.1deg;">1</span>
+			<span class="char" style="--angle: 365.8deg;">2</span>
+			<span class="char" style="--angle: 375.5deg;">&nbsp;</span>
+	    </div>
+		<div class="clock-face">
+			<div class="hand hour-hand "></div>
+			<div class="hand min-hand"></div>
+			<div class="hand second-hand"></div>
+			<div class="hand hour-redhand"></div>
+			<div class="hand min-redhand"></div>
+		</div>
+	</div>
+	<div class="Daydate"></div>
+	<label class="field-label">
+		予定追加
+	</label>
+	<select id="choice">
+		<option value="398">時間を選択してください</option>
+		<option value="1">1時</option>
+		<option value="2">2時</option>
+		<option value="3">3時</option>
+		<option value="4">4時</option>
+		<option value="5">5時</option>
+		<option value="6">6時</option>
+		<option value="7">7時</option>
+		<option value="8">8時</option>
+		<option value="9">9時</option>
+		<option value="10">10時</option>
+		<option value="11">11時</option>
+		<option value="12">12時</option>
+		<option value="13">13時</option>
+		<option value="14">14時</option>
+		<option value="15">15時</option>
+		<option value="16">16時</option>
+		<option value="17">17時</option>
+		<option value="18">18時</option>
+		<option value="19">19時</option>
+		<option value="20">20時</option>
+		<option value="21">21時</option>
+		<option value="22">22時</option>
+		<option value="23">23時</option>
+		<option value="24">24時</option>
+	</select>
+	<select id="choice2">
+		<option value="398">時間を選択してください</option>
+		<option value="0">0分</option>
+		<option value="5">5分</option>
+		<option value="10">10分</option>
+		<option value="15">15分</option>
+		<option value="20">20分</option>
+		<option value="25">25分</option>
+		<option value="30">30分</option>
+		<option value="35">35分</option>
+		<option value="40">40分</option>
+		<option value="45">45分</option>
+		<option value="50">50分</option>
+		<option value="55">55分</option>
+	</select>
+	<script src="index.js"></script>
   </body>
 </html>

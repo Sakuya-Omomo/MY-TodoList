@@ -3,31 +3,72 @@ let hand2 = document.querySelector('.min-hand');
 let hand3 = document.querySelector('.second-hand');
 
 
-function updatehour(){
+setInterval(function updatehour(){
     let date = new Date;
     let hours = date.getHours();
     let minutes = date.getMinutes();
-    let angle = (hours+minutes/60)*30
+    let angle = (hours+minutes/60 )*30
     hand1.style.transform = `rotate(${angle}deg)`;
-}
+}, 1000);
 
-setInterval(updatehour, 1000);
-
-function updateminute(){
+setInterval(function updateminute(){
     let date = new Date();
     let minutes = date.getMinutes();
-    let angle2 = minutes*6
+    let seconds =date.getSeconds();
+    let angle2 = (minutes+seconds/60)*6
     hand2.style.transform = `rotate(${angle2}deg)`;
-}
+}, 1000);
 
-setInterval(updateminute, 1000);
-
-function updatetime() {
+setInterval(function updatetime() {
     let date = new Date();
     let seconds = date.getSeconds();
-    let angle3 = seconds * 6;
+    let angle3 = seconds*6
     hand3.style.transform = `rotate(${angle3}deg)`;
-    console.log(angle3);
+}, 1000);
+
+let showdate = document.querySelector('.Daydate')
+
+function updateday (){
+    let date = new Date();
+    let day = date.getDate();
+    let month = date.getMonth();
+    let months =month+1
+    let year = date.getFullYear();
+    showdate.innerText = `${year}年${months}月${day}日`
+    console.log(day);
+    setTimeout(updateday,144000000);
 }
 
-setInterval(updatetime, 1000);
+updateday();
+
+let hand4 = document.querySelector('.hour-redhand');
+let hand5 = document.querySelector('.min-redhand');
+let hand6 = document.querySelector('.second-redhand');
+
+let selectHour = document.getElementById('choice');
+
+selectHour.addEventListener('change', function() {
+    let angle6= Number(selectHour.value);
+    if(angle6===398){
+        hand5.style.backgroundColor = 'transparent'
+    }else{
+        let minutes = angle6; 
+        let angle4 = minutes*6
+        hand5.style.transform = `rotate(${angle4}deg)`;
+        hand5.style.backgroundColor = 'red';
+    }
+});
+
+let selectMinute = document.getElementById('choice2');
+
+selectMinute.addEventListener('change',function() {
+    let angle7 = Number(selectMinute.value);
+    if(angle7===398){
+        hand5.style.backgroundColor = 'transparent'
+    }else{
+        let minutes = angle7; 
+        let angle5 = minutes*6
+        hand5.style.transform = `rotate(${angle5}deg)`;
+        hand5.style.backgroundColor = 'red';
+    }
+});
