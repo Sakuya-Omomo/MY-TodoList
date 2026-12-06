@@ -50,12 +50,12 @@ let selectHour = document.getElementById('choice');
 selectHour.addEventListener('change', function() {
     let angle6= Number(selectHour.value);
     if(angle6===398){
-        hand5.style.backgroundColor = 'transparent'
+        hand4.style.backgroundColor = 'transparent'
     }else{
-        let minutes = angle6; 
-        let angle4 = minutes*6
-        hand5.style.transform = `rotate(${angle4}deg)`;
-        hand5.style.backgroundColor = 'red';
+        let Hours = angle6; 
+        let angle4 = Hours*30
+        hand4.style.transform = `rotate(${angle4}deg)`;
+        hand4.style.backgroundColor = 'red';
     }
 });
 
