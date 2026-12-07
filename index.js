@@ -35,7 +35,6 @@ function updateday (){
     let months =month+1
     let year = date.getFullYear();
     showdate.innerText = `${year}年${months}月${day}日`
-    console.log(day);
     setTimeout(updateday,144000000);
 }
 
@@ -45,7 +44,7 @@ let hand4 = document.querySelector('.hour-redhand');
 let hand5 = document.querySelector('.min-redhand');
 let hand6 = document.querySelector('.second-redhand');
 
-let selectHour = document.getElementById('Ctime');
+let selectHour = document.getElementById('Chour');
 
 selectHour.addEventListener('change', function() {
     let angle6= Number(selectHour.value);
@@ -74,7 +73,29 @@ selectMinute.addEventListener('change',function() {
     }
 });
 
-let test = document.getElementById('Send-sc');
-test.addEventListener('click',function(){
-    console.log('hello');
+let selectWc = document.getElementById('Cwc');
+let selectMh = document.getElementById('Cmonth');
+let selectDate = document.getElementById('Cdate');
+let selecthour = document.getElementById('Chour');
+let selectMin = document.getElementById('Cmin')
+let SerchNowDate = new Date();
+let addBtn = document.getElementById('Send-sc')
+addBtn.addEventListener('click',function(){
+    let choiceWc = Number(selectWc.value);
+    let choiceMh = Number(selectMh.value);
+    let choiceDate = Number(selectDate.value);
+    let choiceHour = Number(selecthour.value);
+    let choiceMin = Number(selectMin.value);
+    let ChoiceDate = new Date(
+        choiceWc,
+        choiceMh,
+        choiceDate,
+        choiceHour,
+        choiceMin
+    );
+    if (ChoiceDate>SerchNowDate){
+        console.log('予定を追加しました。')
+    }else{
+        console.log('予定を追加できません。')
+    }
 })

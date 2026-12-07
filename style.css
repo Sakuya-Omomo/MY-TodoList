@@ -144,7 +144,7 @@ body{
   font: inherit;
 }
 
-#Cday{
+#Cdate{
   position: absolute;
   left: 78.5%;
   top: 59%;
@@ -157,8 +157,8 @@ body{
   font: inherit;
 }
 
-#Ctime{
-    position: absolute;
+#Chour{
+  position: absolute;
   left: 78.5%;
   top: 63%;
   width: 13%;
