@@ -19,7 +19,7 @@ body{
   background-color: rgb(170, 169, 169);
   border: 10px solid rgb(0, 0, 0);
   width: 1700px;
-  height: 850px;
+  height: 890px;
 }
 
 .clock{
@@ -118,8 +118,8 @@ body{
   color: #ffffff;
 }
 
-#choice{
-  position: absolute;
+#Cwc{
+    position: absolute;
   left: 78.5%;
   top: 51%;
   width: 13%;
@@ -131,10 +131,62 @@ body{
   font: inherit;
 }
 
-#choice2{
+#Cmonth{
   position: absolute;
   left: 78.5%;
   top: 55%;
+  width: 13%;
+  height: 3%;
+  color: #172033;
+  background-color: #ffffff;
+  border: 1px solid #94a3b8;
+  border-radius: 10px;
+  font: inherit;
+}
+
+#Cday{
+  position: absolute;
+  left: 78.5%;
+  top: 59%;
+  width: 13%;
+  height: 3%;
+  color: #172033;
+  background-color: #ffffff;
+  border: 1px solid #94a3b8;
+  border-radius: 10px;
+  font: inherit;
+}
+
+#Ctime{
+    position: absolute;
+  left: 78.5%;
+  top: 63%;
+  width: 13%;
+  height: 3%;
+  color: #172033;
+  background-color: #ffffff;
+  border: 1px solid #94a3b8;
+  border-radius: 10px;
+  font: inherit;
+}
+
+#Cmin{
+  position: absolute;
+  left: 78.5%;
+  top: 67%;
+  width: 13%;
+  height: 3%;
+  color: #172033;
+  background-color: #ffffff;
+  border: 1px solid #94a3b8;
+  border-radius: 10px;
+  font: inherit;
+}
+
+#Send-sc{
+  position: absolute;
+  left: 78.5%;
+  top: 71%;
   width: 13%;
   height: 3%;
   color: #172033;

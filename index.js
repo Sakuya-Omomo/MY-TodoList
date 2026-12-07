@@ -45,7 +45,7 @@ let hand4 = document.querySelector('.hour-redhand');
 let hand5 = document.querySelector('.min-redhand');
 let hand6 = document.querySelector('.second-redhand');
 
-let selectHour = document.getElementById('choice');
+let selectHour = document.getElementById('Ctime');
 
 selectHour.addEventListener('change', function() {
     let angle6= Number(selectHour.value);
@@ -59,7 +59,8 @@ selectHour.addEventListener('change', function() {
     }
 });
 
-let selectMinute = document.getElementById('choice2');
+
+let selectMinute = document.getElementById('Cmin');
 
 selectMinute.addEventListener('change',function() {
     let angle7 = Number(selectMinute.value);
@@ -72,3 +73,8 @@ selectMinute.addEventListener('change',function() {
         hand5.style.backgroundColor = 'red';
     }
 });
+
+let test = document.getElementById('Send-sc');
+test.addEventListener('click',function(){
+    console.log('hello');
+})
