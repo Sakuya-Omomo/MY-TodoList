@@ -1,3 +1,4 @@
+/*-----------------------------------------時計------------------------------------------*/
 let hand1 = document.querySelector('.hour-hand');
 let hand2 = document.querySelector('.min-hand');
 let hand3 = document.querySelector('.second-hand');
@@ -107,3 +108,25 @@ addBtn.addEventListener('click',function(){
         setTimeout(() => {alert2.style.color = 'transparent';}, 1000);
 
     }}})
+
+/*-------------------------------------------カレンダー----------------------------------------------*/
+let BigMonth=document.getElementById('BigMonth');
+let SmallDay=document.getElementById('SmallDay');
+
+updateBigMonth();
+
+function updateBigMonth (){
+    let date = new Date();
+    let month = date.getMonth();
+    let months =month+1
+    BigMonth.innerText = months
+    console.log(BigMonth);
+    setTimeout(updateBigMonth,144000000);}
+
+updateSmallDay();
+
+function updateSmallDay (){
+    let date = new Date();
+    let Day = date.getDate();
+    SmallDay.innerText = Day
+    setTimeout(updateSmallDay,144000000);}

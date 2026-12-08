@@ -1,3 +1,5 @@
+/*-----------------------------------------本体------------------------------------------*/
+
 html{
   font-size: 100%;
 }
@@ -7,11 +9,13 @@ body{
   max-width: 100%;
   background-color: rgb(43, 43, 43);
   margin-right: 0.5%;
-  display: flex;
   justify-content: space-between;
   gap: 2%;
+  display: flex;
   font-family: "M PLUS Rounded 1c";
 }
+
+/*-----------------------------------------時計------------------------------------------*/
 
 .calenderbody{
   flex: 1;
@@ -20,7 +24,25 @@ body{
   border: 10px solid rgb(0, 0, 0);
   width: 1700px;
   height: 890px;
+  display: flex;
 }
+
+#BigMonth{
+  margin-top: 10px;
+  margin-left: 25px;
+  font-size: 5rem;
+}
+
+#slash{
+  margin-top: 25px;
+  font-size: 4rem;
+}
+
+#SmallDay{
+  font-size: 3rem;
+}
+
+/*-------------------------------------------カレンダー----------------------------------------------*/
 
 .clock{
   margin-right: 95px;
@@ -101,7 +123,7 @@ body{
 
 .Daydate{
   position: absolute;
-  left: 78.5%;
+  left: 78%;
   top: 40%;
   width: 350px;
   height: 100px;
@@ -183,10 +205,23 @@ body{
   font: inherit;
 }
 
-#Send-sc{
+#schedule{
   position: absolute;
   left: 78.5%;
   top: 71%;
+  width: 13%;
+  height: 6%;
+  color: #172033;
+  background-color: #ffffff;
+  border: 1px solid #94a3b8;
+  border-radius: 10px;
+  font: inherit;
+}
+
+#Send-sc{
+  position: absolute;
+  left: 78.5%;
+  top: 78%;
   width: 13%;
   height: 3%;
   color: #172033;
@@ -195,6 +230,7 @@ body{
   border-radius: 10px;
   font: inherit;
 }
+
 
 .alertS{
   position: absolute;

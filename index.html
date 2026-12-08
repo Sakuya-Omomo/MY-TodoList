@@ -10,7 +10,11 @@
   <body>
 	<div class = alertS><b>予定を追加しました!</b></div>
 	<div class = alertN><b>予定を追加できません。</b></div>
-    <div class="calenderbody"></div>
+    <div class="calenderbody">
+		<h1 id="BigMonth">11</h1>
+		<h2 id="slash">/</h2>
+		<h3 id="SmallDay">22</h3>
+	</div>
     <div class="clock">
 		<div class="circular-text-container">
 			<span class="char" style="--angle: 35.0deg;">1</span>
@@ -158,6 +162,7 @@
 		<option value="50">50分</option>
 		<option value="55">55分</option>
 	</select>
+	<input id="schedule" type="text" name="schedule" placeholder="スケジュールを記入" >
 	<button type="button" id="Send-sc">予定を追加する</button>
 	<script src="index.js"></script>
   </body>
