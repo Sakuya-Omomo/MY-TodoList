@@ -42,42 +42,13 @@ updateday();
 
 let hand4 = document.querySelector('.hour-redhand');
 let hand5 = document.querySelector('.min-redhand');
-let hand6 = document.querySelector('.second-redhand');
-
-let selectHour = document.getElementById('Chour');
-
-selectHour.addEventListener('change', function() {
-    let angle6= Number(selectHour.value);
-    if(angle6===398){
-        hand4.style.backgroundColor = 'transparent'
-    }else{
-        let Hours = angle6; 
-        let angle4 = Hours*30
-        hand4.style.transform = `rotate(${angle4}deg)`;
-        hand4.style.backgroundColor = 'red';
-    }
-});
-
-
-let selectMinute = document.getElementById('Cmin');
-
-selectMinute.addEventListener('change',function() {
-    let angle7 = Number(selectMinute.value);
-    if(angle7===398){
-        hand5.style.backgroundColor = 'transparent'
-    }else{
-        let minutes = angle7; 
-        let angle5 = minutes*6
-        hand5.style.transform = `rotate(${angle5}deg)`;
-        hand5.style.backgroundColor = 'red';
-    }
-});
 
 let selectWc = document.getElementById('Cwc');
 let selectMh = document.getElementById('Cmonth');
 let selectDate = document.getElementById('Cdate');
 let selecthour = document.getElementById('Chour');
-let selectMin = document.getElementById('Cmin')
+let selectMin = document.getElementById('Cmin');
+
 let SerchNowDate = new Date();
 let addBtn = document.getElementById('Send-sc')
 addBtn.addEventListener('click',function(){
@@ -88,14 +59,51 @@ addBtn.addEventListener('click',function(){
     let choiceMin = Number(selectMin.value);
     let ChoiceDate = new Date(
         choiceWc,
-        choiceMh,
+        choiceMh-1,
         choiceDate,
         choiceHour,
         choiceMin
     );
-    if (ChoiceDate>SerchNowDate){
+    if(choiceWc===398 ||
+         choiceMh===398 ||
+         choiceDate===398 ||
+         choiceHour===398 ||
+         choiceMin===398
+    ){ let alert2 = document.querySelector('.alertN');
+        alert2.style.color = 'black';
+        setTimeout(() => {alert2.style.color = 'transparent';}, 1000);}else{
+            if (ChoiceDate>SerchNowDate){
         console.log('予定を追加しました。')
+        let selectMinute = document.getElementById('Cmin');
+        let angle7 = Number(selectMinute.value);
+        let alert1 = document.querySelector('.alertS');
+        if(angle7===398){
+            hand5.style.backgroundColor = 'transparent'
+        }else{
+            let minutes = angle7; 
+            let angle5 = minutes*6
+            hand5.style.transform = `rotate(${angle5}deg)`;
+            hand5.style.backgroundColor = 'red';
+        }
+        let selectHour = document.getElementById('Chour');
+        let angle6= Number(selectHour.value);
+        if(angle6===398){
+
+        }else{
+            let Hours = angle6; 
+            let angle4 = Hours*30
+            hand4.style.transform = `rotate(${angle4}deg)`;
+            hand4.style.backgroundColor = 'red';
+            alert1.style.color = 'black';
+            setTimeout(() => {alert1.style.color = 'transparent';}, 1000);
+        }
+
     }else{
         console.log('予定を追加できません。')
-    }
-})
+        let alert2 = document.querySelector('.alertN');
+        hand4.style.backgroundColor = 'transparent'
+        hand5.style.backgroundColor = 'transparent'
+        alert2.style.color = 'black';
+        setTimeout(() => {alert2.style.color = 'transparent';}, 1000);
+
+    }}})

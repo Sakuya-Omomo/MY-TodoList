@@ -50,7 +50,7 @@ body{
 }
 
 .hour-hand{
-  top: 28%;
+  top: 25%;
   width: 10px;
   height: 150px;
 }
@@ -68,7 +68,7 @@ body{
 
 .hour-redhand{
   background-color: transparent;
-  top: 28%;
+  top: 26%;
   width: 5px;
   height: 150px;
 }
@@ -119,7 +119,7 @@ body{
 }
 
 #Cwc{
-    position: absolute;
+  position: absolute;
   left: 78.5%;
   top: 51%;
   width: 13%;
@@ -194,4 +194,22 @@ body{
   border: 1px solid #94a3b8;
   border-radius: 10px;
   font: inherit;
+}
+
+.alertS{
+  position: absolute;
+  left:  50%;
+  top: 10%;
+  width: 200px;
+  height: 20px;
+  color: transparent;
+}
+
+.alertN{
+  position: absolute;
+  left:  50%;
+  top: 10%;
+  width: 200px;
+  height: 20px;
+  color: transparent;
 }
