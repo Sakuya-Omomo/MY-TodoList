@@ -21,6 +21,16 @@ td{
   border: 1.3px solid black;
 }
 
+table th,
+table td {
+  font-size: 14px;
+}
+
+table {
+  width: 100%;
+  table-layout: fixed;
+  word-break: break-word;
+}
 /*-------------------------------------------カレンダー----------------------------------------*/
 
 .calenderbody{
@@ -39,18 +49,8 @@ td{
 
 #BigMonth{ 
   margin-top: 0.8%;
-  margin-left: 0.5%;
+  margin-left: 3.5%;
   font-size: 4.5rem;
-}
-
- #slash{ 
-  margin-top: 1%;
-  font-size: 4rem;
-}
-
-#SmallDay{
-  margin-top: 1.5%;
-  font-size: 4rem;
 }
 
 .data{

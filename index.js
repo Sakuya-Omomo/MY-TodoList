@@ -130,3 +130,37 @@ function updateSmallDay (){
     let Day = date.getDate();
     SmallDay.innerText = Day
     setTimeout(updateSmallDay,144000000);}
+
+
+let data = document.querySelector('.data');
+
+let Day1  = document.getElementById('1');
+let Day2 = document.getElementById('2');
+let Day3 = document.getElementById('3');
+let Day4 = document.getElementById('4');
+let Day5 = document.getElementById('5');
+let Day6 = document.getElementById('6');
+let Day7 = document.getElementById('7');
+let Day8 = document.getElementById('8');
+let Day9 = document.getElementById('9');
+let Day10 = document.getElementById('10');
+let Day11 = document.getElementById('11');
+let Day12 = document.getElementById('12');
+let Day13 = document.getElementById('13');
+let Day14 = document.getElementById('14');
+let Day15 = document.getElementById('15');
+let Day16 = document.getElementById('16');
+let Day17 = document.getElementById('17');
+let Day18 = document.getElementById('18');
+let Day19 = document.getElementById('19');
+let Day20 = document.getElementById('20');
+let Day21 = document.getElementById('21');
+let Day22 = document.getElementById('22');
+let Day23 = document.getElementById('23');
+let Day24 = document.getElementById('24');
+let Day25 = document.getElementById('25');
+let Day26 = document.getElementById('26');
+let Day27 = document.getElementById('27');
+let Day28 = document.getElementById('28');
+let Day29 = document.getElementById('29');
+let Day31 = document.getElementById('31');
