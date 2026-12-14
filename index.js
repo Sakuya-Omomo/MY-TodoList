@@ -84,7 +84,7 @@ addBtn.addEventListener('click',function(){
             let minutes = angle7; 
             let angle5 = minutes*6
             hand5.style.transform = `rotate(${angle5}deg)`;
-            hand5.style.backgroundColor = 'red';
+            hand5.style.backgroundColor = 'red;';
         }
         let selectHour = document.getElementById('Chour');
         let angle6= Number(selectHour.value);
@@ -129,6 +129,7 @@ function updateBigMonth (){
 let today = new Date();
 const year = today.getFullYear();
 const month = today.getMonth();
+const Dates = today.getDate();
 
 let firstDay = new Date(year, month, 1).getDay();
     
@@ -136,13 +137,23 @@ let lastDate = new Date(year, month + 1 , 0).getDate();
 
 let days = document.getElementById("days");
 
+let plans = document.getElementById("plans");
+
 for (let i = 0; i < firstDay; i++) {
     days.innerHTML += "<div></div>";
 }
 
 for (let i = 1; i <= lastDate; i++) {
-    days.innerHTML += `<div>${i}</div>`;
+    days.innerHTML += `<div id='${i}'>${i}<h5></h5><div/>`;
+    if(i === Dates){
+        document.getElementById(i).style.color = 'black';
+        document.getElementById(i).style.border = '3px dotted black'
+        document.getElementById(i).style.backgroundColor = 'white';
+    }
 }
 
+for (let i =1; i <= lastDate; i++) {
+    
+}
 
-// Day13.style.borderColor = 'red'
+// days.innerHTML += `<h2>a</h2>`;
